@@ -1,4 +1,4 @@
-I have learn how to traverse an binary tree 
+I learnt how to traverse an binary tree 
 Traversals
 • Preorder (LRN)
 • Inorder (LNR)
